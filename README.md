@@ -20,10 +20,12 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+<img width="1600" height="900" alt="edited_WhatsApp_Image_2026-12-01_at_14 27 43_(3)" src="https://github.com/user-attachments/assets/8fbadf63-0b1a-42f4-b37d-dafec3e38819" />
 
 
 ## Testbench Program
 
+<img width="1600" height="900" alt="edited_WhatsApp_Image_2026-12-01_at_14 27 43_(4)" src="https://github.com/user-attachments/assets/c28595b3-6522-48c2-8f22-393f29da72be" />
 
 
 
